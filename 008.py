@@ -49,7 +49,7 @@ quantity = st.number_input(
 
 #คำนวณราคาค่าขนส่ง
 price = prices[ticket]
-total =prices*quantity
+total =price * quantity
 
 st.write("ราคาค่าขนส่งต่อกิโลกรัม: ",price,"บาท")
 st.write("น้ำหนักพัสดุ: ",quantity,"กิโลกรัม")
