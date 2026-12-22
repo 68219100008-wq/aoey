@@ -41,7 +41,7 @@ ticket = st.selectbox(
     ["ธรรมดา","ด่วน"]
 )
 quantity = st.number_input
-    ("น้ำหนักพัสดุ (กิโลกรัม)",
+    ("น้ำหนักพัสดุ 'กิโลกรัม' ",
     min_value =0.5
     max_value =50.0
     value =0.5
