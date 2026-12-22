@@ -42,8 +42,8 @@ ticket = st.selectbox(
 )
 quantity = st.number_input(
     "น้ำหนักพัสดุ",
-    min_value =0.5
-    max_value =10.0
+    min_value =0.5,
+    max_value =10.0,
     value =50.0
 )
 
