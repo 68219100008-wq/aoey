@@ -40,7 +40,8 @@ ticket = st.selectbox(
     "เลือกประเภทการจัดส่ง",
     ["ธรรมดา","ด่วน"]
 )
-quantity = st.number_input(
+quantity = st.number_input
+(
     ("น้ำหนักพัสดุ (กิโลกรัม)",
     min_value =0.5
     max_value =50.0
